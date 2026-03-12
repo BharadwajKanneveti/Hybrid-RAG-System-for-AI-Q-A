@@ -1,0 +1,23 @@
+# Python virtual environments
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS-specific
+.DS_Store
+
+# Logs
+logs/
+
+# Data or large models
+*.pth
+*.pt
+*.so
+*.dll
+*.dylib
+*.zip
+*.tar.gz
